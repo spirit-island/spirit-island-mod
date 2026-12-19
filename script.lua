@@ -6200,6 +6200,16 @@ function setupPlayerArea(params)
             positions[vecString] = decal
             table.insert(decals, decal)
         end
+
+        local existingDecals = object.getDecals()
+        if existingDecals then
+            for _, decal in pairs(existingDecals) do
+                if decal.name ~= "Threshold" then
+                    table.insert(decals, decal)
+                end
+            end
+        end
+
         object.setDecals(decals)
     end
     local function checkThresholds(tiles, cards, elements)

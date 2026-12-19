@@ -61,5 +61,9 @@
   },
   "Bag": {
     "Order": 0
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "e68db53c8099af3df007fe4740a55db1"
   }
 }

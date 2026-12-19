@@ -51,5 +51,9 @@
     "MaterialIndex": 0,
     "TypeIndex": 0,
     "CastShadows": true
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "04470b222a6049044b895ca2e0de237e"
   }
 }

@@ -37,9 +37,11 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
   "Text": {
     "Text": "Damage",
+    "OwnerSteamID": 0,
     "colorstate": {
       "r": 0.9094,
       "g": 0.9094,

@@ -37,9 +37,11 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
   "Text": {
     "Text": "3",
+    "OwnerSteamID": 0,
     "colorstate": {
       "r": 1.0,
       "g": 0.7137,

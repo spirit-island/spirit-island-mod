@@ -40,6 +40,7 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
   "CustomImage": {
     "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/2308724646351482563/1AF09B04F6AA49054DE727A9EA520DDFAE6D7A8C/",

@@ -11,7 +11,7 @@
     <Text color="#FFFFFF" fontSize="44" verticalOverflow="Overflow"/>
     <Button fontSize="44" tooltipFontSize="30" tooltipBackgroundColor="#000000"/>
     <Dropdown fontSize="44" tooltipFontSize="30" tooltipBackgroundColor="#000000" resizeTextMaxSize="44" itemHeight="52" scrollSensitivity="44" dropdownHeight="520" resizeTextForBestFit="true" textAlignment="MiddleCenter"/>
-    <Toggle toggleWidth="40" toggleHeight="40" textColor="#FFFFFF" fontSize="40" verticalOverflow="Overflow" tooltipFontSize="30" tooltipBackgroundColor="#000000" />
+    <Toggle toggleWidth="40" toggleHeight="40" textColor="#FFFFFF" fontSize="40" verticalOverflow="Overflow" tooltipFontSize="30" tooltipBackgroundColor="#000000"/>
     <Slider wholeNumbers="true" tooltipFontSize="30" tooltipBackgroundColor="#000000" tooltipPosition="Below"/>
     <Text class="slider" alignment="LowerCenter"/>
     <Text class="header" alignment="MiddleLeft"/>

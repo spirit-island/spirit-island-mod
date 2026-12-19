@@ -53,5 +53,9 @@
       "UniqueBack": false,
       "Type": 0
     }
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "9da6586fb3ce61c2a131bf424692ccef"
   }
 }

@@ -6966,6 +6966,7 @@ function setupColorPickButtons(obj, seat)
                 position = "0 0 -80",
                 rotation = "0 0 180",
                 constraint = "FixedColumnCount",
+                constraintCount = "2",
                 cellSize = "270 110",
             },
             children = buttons,

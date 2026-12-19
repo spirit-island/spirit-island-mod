@@ -5073,7 +5073,7 @@ function BoardCallback(obj, pos, rot, extra, scaleOrigin)
     obj.setRotationSmooth(rot, false, true)
     local scaleFactor = scaleFactors[SetupChecker.getVar("optionalScaleBoard")]
     obj.setPositionSmooth(scaleFactor.position*pos + (1-scaleFactor.position)*scaleOrigin, false, true)
-    Wait.condition(function() setupMap(obj,extra) end, function() return obj.resting and not obj.loading_custom end)
+    Wait.condition(function() setupMap(obj,extra) end, function() return not obj.isSmoothMoving() and not obj.loading_custom end)
 end
 function setupMap(map, extra)
     _G["setupMapCo"] = function()

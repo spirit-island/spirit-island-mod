@@ -1,0 +1,13 @@
+<GridLayout childForceExpandWidth="false" childForceExpandHeight="false" childAlignment="MiddleCenter" spacing="30" position="0 0 -80" rotation="0 0 180" constraint="FixedColumnCount" constraintCount="2" cellSize="270 110">
+  <Button id="Red" onClick="Global/pickColor(125e82)" colors="#da1917|#da1917|#da1917|#da191780" textColor="rgb(1,1,1)" text="Pick Red" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Purple" onClick="Global/pickColor(125e82)" colors="#9f1fef|#9f1fef|#9f1fef|#9f1fef80" textColor="rgb(1,1,1)" text="Pick Purple" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Yellow" onClick="Global/pickColor(125e82)" colors="#e6e42b|#e6e42b|#e6e42b|#e6e42b80" textColor="rgb(0,0,0)" text="Pick Yellow" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Blue" onClick="Global/pickColor(125e82)" colors="#1e87ff|#1e87ff|#1e87ff|#1e87ff80" textColor="rgb(1,1,1)" text="Pick Blue" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Green" onClick="Global/pickColor(125e82)" colors="#30b22a|#30b22a|#30b22a|#30b22a80" textColor="rgb(1,1,1)" text="Pick Green" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Orange" onClick="Global/pickColor(125e82)" colors="#f3631c|#f3631c|#f3631c|#f3631c80" textColor="rgb(0,0,0)" text="Pick Orange" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Teal" onClick="Global/pickColor(125e82)" colors="#20b09a|#20b09a|#20b09a|#20b09a80" textColor="rgb(0,0,0)" text="Pick Teal" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Pink" onClick="Global/pickColor(125e82)" colors="#f46fcd|#f46fcd|#f46fcd|#f46fcd80" textColor="rgb(0,0,0)" text="Pick Pink" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="Brown" onClick="Global/pickColor(125e82)" colors="#703a16|#703a16|#703a16|#703a1680" textColor="rgb(1,1,1)" text="Pick Brown" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+  <Button id="White" onClick="Global/pickColor(125e82)" colors="#ffffff|#ffffff|#ffffff|#ffffff80" textColor="rgb(0,0,0)" text="Pick White" fontSize="44" minWidth="270" minHeight="110" visibility="" />
+</GridLayout>
+<Button onClick="Global/swapPlace(125e82)" text="Swap Place" fontSize="44" position="0 420 -80" rotation="0 0 180" width="270" height="110" visibility="White|Brown|Red|Orange|Yellow|Green|Teal|Blue|Purple|Pink|Navy|Pine|Mint|Tan|Sky|Plum" />

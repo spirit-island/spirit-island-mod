@@ -1449,24 +1449,26 @@ function setupExpansion(bag)
         for _,obj in pairs(bag.getObjects()) do
             if obj.name == "Fear" then
                 local fearDeck = bag.takeObject({guid = obj.guid})
-                Global.getVar("fearDeckSetupZone").getObjects()[1].putObject(fearDeck)
+                Wait.frames(function() Global.getVar("fearDeckSetupZone").getObjects()[1].putObject(fearDeck) end, 1)
             elseif obj.name == "Minor Powers" then
                 local minorPowers = bag.takeObject({guid = obj.guid})
-                getObjectFromGUID(Global.getVar("minorPowerZone")).getObjects()[1].putObject(minorPowers)
+                Wait.frames(function() getObjectFromGUID(Global.getVar("minorPowerZone")).getObjects()[1].putObject(minorPowers) end, 1)
             elseif obj.name == "Major Powers" then
                 local majorPowers = bag.takeObject({guid = obj.guid})
-                getObjectFromGUID(Global.getVar("majorPowerZone")).getObjects()[1].putObject(majorPowers)
+                Wait.frames(function() getObjectFromGUID(Global.getVar("majorPowerZone")).getObjects()[1].putObject(majorPowers) end, 1)
             elseif obj.name == "Blight Cards" then
                 local blightCards = bag.takeObject({guid = obj.guid})
-                Global.getVar("blightDeckZone").getObjects()[1].putObject(blightCards)
+                Wait.frames(function() Global.getVar("blightDeckZone").getObjects()[1].putObject(blightCards) end, 1)
             elseif obj.name == "Events" then
                 if Global.getTable("events")[bag.getName()] then
                     eventsStarted = true
                     local eventDeckZone = Global.getVar("eventDeckZone")
                     if #eventDeckZone.getObjects() > 0 then
                         local events = bag.takeObject({guid = obj.guid})
-                        eventDeckZone.getObjects()[1].putObject(events)
-                        eventsDone = true
+                        Wait.frames(function()
+                            eventDeckZone.getObjects()[1].putObject(events)
+                            eventsDone = true
+                        end, 1)
                     else
                         local events = bag.takeObject({
                             guid = obj.guid,

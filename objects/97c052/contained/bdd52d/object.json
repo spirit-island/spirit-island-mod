@@ -53,6 +53,10 @@
       "Stretch": true
     }
   },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "63633dfbc3d3ae488a14af5e947ffa8a"
+  },
   "AttachedSnapPoints": [
     {
       "Position": {

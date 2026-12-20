@@ -46,6 +46,24 @@ Tints = {
     ["White"] = {
         Presence = "#FFFFFF",
     },
+    ["Navy"] = {
+        Presence = "#1F3A8B",
+    },
+    ["Pine"] = {
+        Presence = "#036F4F",
+    },
+    ["Mint"] = {
+        Presence = "#B4FDC0",
+    },
+    ["Tan"] = {
+        Presence = "#CDAB80",
+    },
+    ["Sky"] = {
+        Presence = "#4BD2FF",
+    },
+    ["Plum"] = {
+        Presence = "#995380",
+    },
 }
 ---- Used with Adversary Scripts
 eventDeckZone = "a16796"
@@ -327,6 +345,7 @@ function GetSacredSiteUrl(params)
     elseif params.color == "White" then
         return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577510383/5ABC8245C0D4D145DBB816C93FB59DFACB332E41/"
     else
+        -- TODO: support the new 6 presence colors
         return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577510383/5ABC8245C0D4D145DBB816C93FB59DFACB332E41/"
     end
 end
@@ -6973,7 +6992,7 @@ function setupColorPickButtons(obj, seat)
                 childForceExpandHeight = "false",
                 childAlignment = "MiddleCenter",
                 spacing = "30",
-                position = "0 0 -80",
+                position = "0 0 -1001",
                 rotation = "0 0 180",
                 constraint = "FixedColumnCount",
                 constraintCount = "2",
@@ -6989,7 +7008,7 @@ function setupColorPickButtons(obj, seat)
                 onClick = "Global/swapPlace("..obj.guid..")",
                 text = "Swap Place",
                 fontSize = "44",
-                position = "0 420 -80",
+                position = "0 640 -80",
                 rotation = "0 0 180",
                 width = "270",
                 height = "110",

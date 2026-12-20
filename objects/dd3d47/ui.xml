@@ -1,1 +1,0 @@
-<Toggle id="Prussia" toggleWidth="40" toggleHeight="40" position="-95 -128 -28" rotation="0 0 180" scale="0.5 1 0.5" isOn="true" onValueChanged="SetupChecker/toggleAdversary" active="true" />

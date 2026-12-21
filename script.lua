@@ -6942,7 +6942,7 @@ end
 function setupColorPickButtons(obj, seat)
     local buttons = {}
     for color,_ in pairs(Tints) do
-        if not seat or not playerTables[color] then
+        if (not seat or not playerTables[color]) and Color[color] then
             local buttonColor = Color[color]:toHex(false)
             local textColor = fontColor(Color[color])
             local func = "pickColor"

@@ -2544,7 +2544,7 @@ function updateToggleGrid(id, values, onValueChanged)
             end
             table.insert(t.children[1].children[1].children, {
                 tag="Toggle",
-                value=name,
+                value=" "..name,
                 attributes=attributes,
                 children={},
             })

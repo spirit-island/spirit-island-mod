@@ -1,7 +1,7 @@
 {
   "SaveName": "Spirit Island [By MJ & iakona]",
-  "EpochTime": 1798041001,
-  "Date": "12/23/2026 9:50:01 AM",
+  "EpochTime": 1798040972,
+  "Date": "12/23/2026 9:49:32 AM",
   "VersionNumber": "v20.0.7",
   "GameMode": "Spirit Island [By MJ & iakona]",
   "GameType": "Game",
@@ -496,7 +496,7 @@
   "DecalPallet": [],
   "LuaProject": {
     "Format": "Default",
-    "Hash": "3050d100d6df56f226ed3fcb566cc5e1"
+    "Hash": "be5d8fd2aa1872e1d5bd46ff04368ee5"
   },
   "CustomUIAssets": [
     {

@@ -330,7 +330,7 @@ function onObjectEnterContainer(container, object)
     end
 end
 function GetSacredSiteUrl(params)
-if params.color == "Red" then
+    if params.color == "Red" then
         return "https://steamusercontent-a.akamaihd.net/ugc/17810065245287700472/5E80FD0E83F644F570EE11CAF0604BA85F699283/"
     elseif params.color == "Purple" then
         return "https://steamusercontent-a.akamaihd.net/ugc/17050999695137032333/45197DF7E94E836C298D3C862E7181D4167DDB35/"
@@ -6965,13 +6965,13 @@ function setupColorPickButtons(obj, seat)
             local func = "pickColor"
             local text = "Pick "
             local fontSize = "44"
-            local minWidth = "270"
+            local tooltip = ""
             local visibility = ""
             if not seat then
                 func = "swapColor"
-                text = "Swap to "
+                text = ""
                 fontSize = "70"
-                minWidth = "600"
+                tooltip = "Swap to "..color
                 visibility = visiTableToString(invertVisiTable({"Black", "Grey"}))
             end
             table.insert(buttons, {
@@ -6983,7 +6983,8 @@ function setupColorPickButtons(obj, seat)
                     textColor = "rgb("..textColor[1]..","..textColor[2]..","..textColor[3]..")",
                     text = text..color,
                     fontSize = fontSize,
-                    minWidth = minWidth,
+                    tooltip = tooltip,
+                    minWidth = "270",
                     minHeight = "110",
                     visibility = visibility,
                 },
@@ -6997,19 +6998,13 @@ function setupColorPickButtons(obj, seat)
             })
         end
     end
-    local tag = "GridLayout"
-    if not seat then
-        tag = "VerticalLayout"
-    end
     local xml = {
         {
-            tag = tag,
+            tag = "GridLayout",
             attributes = {
-                childForceExpandWidth = "false",
-                childForceExpandHeight = "false",
                 childAlignment = "MiddleCenter",
                 spacing = "30",
-                position = "0 0 -1001",
+                position = "0 0 -80",
                 rotation = "0 0 180",
                 constraint = "FixedColumnCount",
                 constraintCount = "2",

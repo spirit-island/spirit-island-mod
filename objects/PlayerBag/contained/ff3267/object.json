@@ -51,6 +51,10 @@
     "TypeIndex": 5,
     "CastShadows": false
   },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "2e690d943b1c13a7e6bfc268d01b9ecb"
+  },
   "States": {
     "2": {
       "GUID": "d7e23f",

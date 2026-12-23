@@ -37,6 +37,7 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
   "CardID": 114200,
   "SidewaysCard": false,
@@ -50,5 +51,9 @@
       "UniqueBack": false,
       "Type": 0
     }
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "96fefee98ba10e98931cca9a054a17f9"
   }
 }

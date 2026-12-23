@@ -52,5 +52,9 @@
       "StandUp": false,
       "Stackable": false
     }
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "f99ed2c886f612db1d6f55be1af66892"
   }
 }

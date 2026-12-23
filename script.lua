@@ -1,5 +1,5 @@
 ---- Versioning
-version = "4.7.0"
+version = "5.0.0"
 versionGuid = "57d9fe"
 ---- Used with Spirit Board Scripts
 counterBag = "EnergyCounters"
@@ -45,6 +45,31 @@ Tints = {
     },
     ["White"] = {
         Presence = "#FFFFFF",
+        Token = "#B26C2A"
+    },
+    ["Navy"] = {
+        Presence = "#1F3A8B",
+        Token = "#415EB7"
+    },
+    ["Pine"] = {
+        Presence = "#036F53",
+        Token = "#008960"
+    },
+    ["Mint"] = {
+        Presence = "#91FFA3",
+        Token = "#86FD9A"
+    },
+    ["Tan"] = {
+        Presence = "#D99B25",
+        Token = "#FFB945"
+    },
+    ["Sky"] = {
+        Presence = "#4BD2FF",
+        Token = "#4FD3FF"
+    },
+    ["Plum"] = {
+        Presence = "#995380",
+        Token = "#B36999"
     },
 }
 ---- Used with Adversary Scripts
@@ -306,28 +331,40 @@ function onObjectEnterContainer(container, object)
     end
 end
 function GetSacredSiteUrl(params)
-    if params.color == "Red" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577478456/5AED930161D049CE76309D9A144DD720B6CD90DD/"
+if params.color == "Red" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/17810065245287700472/5E80FD0E83F644F570EE11CAF0604BA85F699283/"
     elseif params.color == "Purple" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577508377/A054E6F4C28CDA53A6E1007637DAE2B31AD3B040/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/17050999695137032333/45197DF7E94E836C298D3C862E7181D4167DDB35/"
     elseif params.color == "Yellow" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577505356/7E936312C2DC02ADCBCF73431D14F0179648D945/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/14285427921042421932/E676D4E4B36CD96BF7E9DFB5059D3FB34E77E93B/"
     elseif params.color == "Blue" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577507696/4F328278536C079106E848C8CABE70CAC02B7D71/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/16756396586182769728/4422843288AC9C5A9B2EAE0CFA515A572F25918C/"
     elseif params.color == "Green" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577506124/3D05984B0E7FD2B6CFA262613512D65333CCDF0E/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/17697832021238260194/7CAB73B0551E2A74664441FBD1A8F9FB67B89F33/"
     elseif params.color == "Orange" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577503990/84E8BA700D5F36B9E7A1509F63B2108E55E1DE02/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/12459066457152031971/884D57A7A207FD7A1346189576F9FEF45EAB1ABE/"
     elseif params.color == "Teal" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577507093/7F7AF0689015B0E9FEE404761DC05492342C6106/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/11844144529763016392/81D1B710E84C24A874B9022F88C966B33144FF66/"
     elseif params.color == "Pink" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577508994/315444E91F9EA15D5C71DD676752C16EAD13A510/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/11690799058558776766/7C22A837A0EC5D020485B615556A0F04F057BD62/"
     elseif params.color == "Brown" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577509725/F59973839DF9CEF36777772990C72655C44339E2/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/16329157916454679800/D4F2A6AACF66092D41488BB7B6CA6AF821961028/"
     elseif params.color == "White" then
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577510383/5ABC8245C0D4D145DBB816C93FB59DFACB332E41/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/16030633884694918169/BD77699FFB6B981704B35E0FB9C0D2DF8FF16499/"
+    elseif params.color == "Plum" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/16146158597757993668/2007C45BF5D0E7468BC90FCC8494D56CB7D65AA7/"
+    elseif params.color == "Navy" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/17602225156781900165/9A22D529B4E6E9E5E6F0FD055B0C644F1E068D12/"
+    elseif params.color == "Sky" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/12405480023746098527/1433504C8B8B2B5F5A4728EEB82116A4BEE8F46C/"
+    elseif params.color == "Tan" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/13490945909770203883/C8FF8BCE0C1F0600BF330BF09F95FBC458743EA6/"
+    elseif params.color == "Mint" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/14319370638571940698/7880B2AE6EB80954E944008BCE479C74A1F003A9/"
+    elseif params.color == "Pine" then
+        return "https://steamusercontent-a.akamaihd.net/ugc/11410737665629111524/052AA0D78542002029EFA076BFEC9EB85920D2D3/"
     else
-        return "https://steamusercontent-a.akamaihd.net/ugc/1923617670577510383/5ABC8245C0D4D145DBB816C93FB59DFACB332E41/"
+        return "https://steamusercontent-a.akamaihd.net/ugc/16030633884694918169/BD77699FFB6B981704B35E0FB9C0D2DF8FF16499/"
     end
 end
 function makeSacredSite(params)
@@ -5073,7 +5110,7 @@ function BoardCallback(obj, pos, rot, extra, scaleOrigin)
     obj.setRotationSmooth(rot, false, true)
     local scaleFactor = scaleFactors[SetupChecker.getVar("optionalScaleBoard")]
     obj.setPositionSmooth(scaleFactor.position*pos + (1-scaleFactor.position)*scaleOrigin, false, true)
-    Wait.condition(function() setupMap(obj,extra) end, function() return obj.resting and not obj.loading_custom end)
+    Wait.condition(function() setupMap(obj,extra) end, function() return not obj.isSmoothMoving() and not obj.loading_custom end)
 end
 function setupMap(map, extra)
     _G["setupMapCo"] = function()
@@ -6200,6 +6237,16 @@ function setupPlayerArea(params)
             positions[vecString] = decal
             table.insert(decals, decal)
         end
+
+        local existingDecals = object.getDecals()
+        if existingDecals then
+            for _, decal in pairs(existingDecals) do
+                if decal.name ~= "Threshold" then
+                    table.insert(decals, decal)
+                end
+            end
+        end
+
         object.setDecals(decals)
     end
     local function checkThresholds(tiles, cards, elements)
@@ -6913,7 +6960,7 @@ end
 function setupColorPickButtons(obj, seat)
     local buttons = {}
     for color,_ in pairs(Tints) do
-        if not seat or not playerTables[color] then
+        if (not seat or not playerTables[color]) and Color[color] then
             local buttonColor = Color[color]:toHex(false)
             local textColor = fontColor(Color[color])
             local func = "pickColor"
@@ -6963,9 +7010,10 @@ function setupColorPickButtons(obj, seat)
                 childForceExpandHeight = "false",
                 childAlignment = "MiddleCenter",
                 spacing = "30",
-                position = "0 0 -80",
+                position = "0 0 -1001",
                 rotation = "0 0 180",
                 constraint = "FixedColumnCount",
+                constraintCount = "2",
                 cellSize = "270 110",
             },
             children = buttons,
@@ -6978,7 +7026,7 @@ function setupColorPickButtons(obj, seat)
                 onClick = "Global/swapPlace("..obj.guid..")",
                 text = "Swap Place",
                 fontSize = "44",
-                position = "0 420 -80",
+                position = "0 640 -80",
                 rotation = "0 0 180",
                 width = "270",
                 height = "110",

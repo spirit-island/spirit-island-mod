@@ -4,7 +4,7 @@
     "posX": -37.66999816894531,
     "posY": 0.8896147608757019,
     "posZ": 56.29999923706055,
-    "rotX": 1.6111515677152966e-08,
+    "rotX": 8.153165254043415e-09,
     "rotY": 180.0,
     "rotZ": 180.0,
     "scaleX": 1.098099946975708,
@@ -37,6 +37,7 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": true,
+  "HiddenSilhouette": false,
   "Hands": false,
   "SidewaysCard": false,
   "DeckIDs": [

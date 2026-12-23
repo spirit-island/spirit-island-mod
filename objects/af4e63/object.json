@@ -20,7 +20,7 @@
     "z": 0.0
   },
   "ColorDiffuse": {
-    "r": 0.39609989523887634,
+    "r": 0.3960999548435211,
     "g": 0.7646999955177307,
     "b": 0.9136999845504761
   },
@@ -37,9 +37,8 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
-  "MaterialIndex": -1,
-  "MeshIndex": -1,
   "CustomMesh": {
     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1836915105927960218/D101BAE77AFA4DA599A21DFB81AA6C53289DD81E/",
     "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/1836915105931505750/CDE2ECADF7D9370E0B4711DC6172B3EAC5DACF7A/",

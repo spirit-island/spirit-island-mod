@@ -37,9 +37,8 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
-  "MaterialIndex": -1,
-  "MeshIndex": -1,
   "CustomMesh": {
     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1761463413139112068/2E30F67AF191586627EA5A5649C1CE3767F85214/",
     "DiffuseURL": "",
@@ -59,5 +58,9 @@
       "FresnelStrength": 0.0
     },
     "CastShadows": false
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "4b8da7b1f3ce06c78d7147ec122a258d"
   }
 }

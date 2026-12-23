@@ -5,11 +5,11 @@ function onLoad(saved_data)
         local loaded_data = JSON.decode(saved_data)
         self.setTable("thresholds", loaded_data.thresholds)
     end
-    CreateButton()
+    PickPower()
 end
 -- card loading end
 
-function CreateButton()
+function PickPower()
     self.createButton({
         click_function = "drawMajors",
         function_owner = self,

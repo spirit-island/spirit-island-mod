@@ -20,9 +20,9 @@
     "z": 0.0
   },
   "ColorDiffuse": {
-    "r": 0.20029985904693604,
-    "g": 0.1602998673915863,
-    "b": 0.15179988741874695
+    "r": 0.2002999186515808,
+    "g": 0.16029992699623108,
+    "b": 0.15179994702339172
   },
   "Tags": [
     "Uninteractable"
@@ -40,6 +40,7 @@
   "Tooltip": false,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
   "CustomMesh": {
     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1754683441115249154/B284A821AE46B04E3399AE51B6B94ED0BEFC5F92/",
@@ -50,5 +51,9 @@
     "MaterialIndex": 0,
     "TypeIndex": 0,
     "CastShadows": true
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "04470b222a6049044b895ca2e0de237e"
   }
 }

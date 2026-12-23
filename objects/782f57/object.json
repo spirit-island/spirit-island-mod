@@ -20,8 +20,8 @@
     "z": 0.0
   },
   "ColorDiffuse": {
-    "r": 0.08239992707967758,
-    "g": 0.05879995971918106,
+    "r": 0.08239995688199997,
+    "g": 0.05879998207092285,
     "b": 0.03920000046491623
   },
   "Tags": [
@@ -40,5 +40,6 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false
 }

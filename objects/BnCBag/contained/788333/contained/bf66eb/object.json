@@ -51,6 +51,10 @@
       "Type": 0
     }
   },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "f31c93abc862c948ec7238693df4350f"
+  },
   "States": {
     "2": {
       "GUID": "ad5b9a",

@@ -21,7 +21,7 @@
   },
   "ColorDiffuse": {
     "r": 0.6926000714302063,
-    "g": 0.34319987893104553,
+    "g": 0.3431999385356903,
     "b": 0.9703999161720276
   },
   "Tags": [
@@ -41,6 +41,7 @@
   "Tooltip": true,
   "GridProjection": false,
   "HideWhenFaceDown": false,
+  "HiddenSilhouette": false,
   "Hands": false,
   "CustomMesh": {
     "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/1752435057675692177/2E39782B083F00F469A83F58EA653854FED63965/",

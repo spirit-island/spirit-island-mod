@@ -7,7 +7,6 @@
 
 
 
-
 Spawn Objects:
 Num 1 - Explorer
 Num 2 - Town

@@ -1835,6 +1835,8 @@ function SetupFear()
         fearCards[2] = fearCards[2] + 1
     end
 
+    printToAll("Fear Deck: "..fearCards[1].."/"..fearCards[2].."/"..fearCards[3], Color.White)
+
     local handZone = Player["Black"].getHandTransform(1)
     local fearDeck = fearDeckSetupZone.getObjects()[1]
     local count = 0
@@ -3243,12 +3245,33 @@ function SetupInvaderDeck()
         deckTable = scenarioCard.call("InvaderDeckSetup",{deck = deckTable})
     end
 
-    -- Any cards specifically placed in deck should not be randomly grabbed for other places in deck
-    for _,card in pairs(deckTable) do
+    local deckString = ""
+    local prevStage = -1
+    -- We want to use ipairs here to skip over blacklist key
+    for _,card in ipairs(deckTable) do
+        if type(card) == "string" and card:sub(-1) == "*" then
+            card = card:sub(1, -2)
+        end
+
+        local currStage = card
+        -- Any cards specifically placed in deck should not be randomly grabbed for other places in deck
         if invaderCards[card] then
             deckTable.blacklist[card] = true
+            currStage = invaderCards[card].stage
+
+            -- Special handling of Habsburg-Mining
+            if card == "L" then
+                card = "S"
+            end
         end
+
+        if prevStage ~= -1 and prevStage ~= currStage then
+            deckString = deckString.."-"
+        end
+        deckString = deckString..card
+        prevStage = currStage
     end
+    printToAll("Invader Deck: "..deckString, Color.White)
     grabInvaderCards(deckTable)
 
     return 1

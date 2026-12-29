@@ -37,7 +37,7 @@
         - To set a double digit state: hover + two numbers in quick succession)
 - To make a Sacred Site
   - Stack your Presence, or
-  - Set the Presence to state 2 (for Spirits who have others ways of making Sacred Sites, e.g. Rivers Surges in Sunlight)
+  - Right-click and press "Toggle Sacred Site" (for Spirits who have others ways of making Sacred Sites, e.g. Rivers Surges in Sunlight)
 - To Remove a piece
   - Drop it on the Ocean playmat to Removes the piece
 - To Destroy a piece

@@ -240,12 +240,6 @@ function setupSpirit(obj, player_color)
     presenceData.ColorDiffuse.r = color.r
     presenceData.ColorDiffuse.g = color.g
     presenceData.ColorDiffuse.b = color.b
-    presenceData.States[2].Nickname = player_color.."'s "..presenceData.States[2].Nickname
-    presenceData.States[2].ColorDiffuse.r = color.r
-    presenceData.States[2].ColorDiffuse.g = color.g
-    presenceData.States[2].ColorDiffuse.b = color.b
-    presenceData.States[2].AttachedDecals[1].CustomDecal.Name = player_color.."'s "..presenceData.States[2].AttachedDecals[1].CustomDecal.Name
-    presenceData.States[2].AttachedDecals[1].CustomDecal.ImageURL = Global.call("GetSacredSiteUrl", {color = player_color})
     for i = 1,13 do
         local p = snaps[i]
         if i <= #snaps then

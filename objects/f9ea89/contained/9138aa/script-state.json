@@ -1,5 +1,5 @@
 {
-  "broadcast": "To show your Presence in Wetlands are Sacred Sites (due to River's Domain) change that Presence to its second state.",
+  "broadcast": "To show your Presence in Wetlands are Sacred Sites (due to River's Domain) right click Presence and click \"Toggle Sacred Site.\"",
   "reminder": {
     "field": "ImageSecondaryURL",
     "height": 1.2414,

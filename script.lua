@@ -321,6 +321,7 @@ function onObjectEnterContainer(container, object)
         if container.getQuantity() == 2 then
             -- This will trigger twice when a chip container is formed
             -- Not sure of a way around it, but with setDecals it's harmless
+            applyPresenceContextMenuItems(container)
             makeSacredSite({obj = container})
         end
         local playerColor = object.getName():sub(1,-12)
@@ -475,12 +476,12 @@ function makeLabel(obj, count, thickness, offset, labelColor, backdrop)
 end
 function onObjectLeaveContainer(container, object)
     if container.hasTag("Presence") and object.hasTag("Presence") then
-        if container.getQuantity() == 1 and container.remainder.getStateId() ~= 2 then
+        if container.getQuantity() == 1 then
+            applyPresenceContextMenuItems(container.remainder)
             container.remainder.setDecals({})
         end
-        if object.getStateId() ~= 2 then
-            object.setDecals({})
-        end
+        applyPresenceContextMenuItems(object)
+        object.setDecals({})
         local playerColor = object.getName():sub(1,-12)
         local labelColor = fontColor(Color[playerColor])
         makeLabel(container, 2, 0.3, -0.15, labelColor, false)
@@ -1007,6 +1008,8 @@ function onLoad(saved_data)
             applyPowerCardContextMenuItems(obj)
         elseif obj.hasTag("Spirit") then
             applySpiritContextMenuItems(obj)
+        elseif obj.hasTag("Presence") and obj.getName() ~= "Incarna" then
+            applyPresenceContextMenuItems(obj)
         end
     end
 
@@ -7879,18 +7882,8 @@ function recolorPlayerPieces(fromColor, toColor)
                         if obj.getDecals() then
                             makeSacredSite({obj = obj})
                         end
-                        local originalState = obj.getStateId()
-                        if originalState == 1 then
-                            obj = obj.setState(2)
-                        else
-                            obj = obj.setState(1)
-                        end
-                        obj.setColorTint(a.presenceTint)
-                        obj.setName(newname)
-                        if obj.getDecals() then
-                            makeSacredSite({obj = obj})
-                        end
-                        _ = obj.setState(originalState)
+                        -- Need to add a reload in order to force the non-bottom presences in stack to properly recolor
+                        obj.reload()
                     end
                 elseif suffix == "Defend" then
                     -- Easier to grab new defend marker than to change the name and color of every state
@@ -8174,14 +8167,16 @@ function isPowerCard(params)
     return params.card.type == "Card" and (params.card.hasTag("Minor") or params.card.hasTag("Major") or params.card.hasTag("Unique"))
 end
 function onObjectSpawn(obj)
-    if isPowerCard({card=obj}) then
-        applyPowerCardContextMenuItems(obj)
-    elseif obj.hasTag("Seat") then
+    if obj.hasTag("Seat") then
         table.insert(seatTables, obj.guid)
         setupColorPickButtons(obj, true)
         SetupChecker.call("updateMaxPlayers", {max = getSeatCount()})
+    elseif isPowerCard({card=obj}) then
+        applyPowerCardContextMenuItems(obj)
     elseif obj.hasTag("Spirit") then
         applySpiritContextMenuItems(obj)
+    elseif obj.hasTag("Presence") and obj.getName() ~= "Incarna" then
+        applyPresenceContextMenuItems(obj)
     end
 end
 function onObjectDestroy(obj)
@@ -8457,6 +8452,24 @@ function applySpiritContextMenuItems(spirit)
             function(player_color) duplicateSpirit(spirit) end,
             false)
     end
+end
+function applyPresenceContextMenuItems(presence)
+    if presence.getQuantity() > 1 then
+        presence.clearContextMenu()
+        return
+    end
+
+    presence.addContextMenuItem(
+        "Toggle Sacred Site",
+        function(player_color)
+            if presence.getDecals() then
+                presence.setDecals({})
+            else
+                -- We don't want to pass in player_color in case people are playing two handed
+                makeSacredSite({obj = presence})
+            end
+        end,
+        false)
 end
 
 function duplicateSpirit(spirit)

@@ -60,5 +60,9 @@
       "FresnelStrength": 0.0
     },
     "CastShadows": true
+  },
+  "LuaProject": {
+    "Format": "Default",
+    "Hash": "638db5a975209d40fe4d60a63f82c20c"
   }
 }

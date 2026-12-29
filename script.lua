@@ -305,6 +305,17 @@ function onObjectCollisionExit(hit_object, collision_info)
         scenarioCard.call("onObjectCollisionExit", {hit_object=hit_object, collision_info=collision_info})
     end
 end
+function onObjectStateChange(object)
+    if object.hasTag("Presence") then
+        if object.getQuantity() == -1 then
+            return
+        end
+
+        local playerColor = object.getName():sub(1,-12)
+        local labelColor = fontColor(Color[playerColor])
+        makeLabel(object, 2, 0.3, -0.15, labelColor, false)
+    end
+end
 function onObjectEnterContainer(container, object)
     if container.hasTag("Presence") and object.hasTag("Presence") then
         if container.getQuantity() == 2 then

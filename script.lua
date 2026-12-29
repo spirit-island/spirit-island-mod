@@ -3577,9 +3577,14 @@ function PostSetup()
     createDifficultyButton()
 
     if SetupChecker.getVar("exploratoryBODAN") then
-        -- TODO change bag image to exploratory (eventually)
         local spirit = getObjectFromGUID("fa9c2f")
         if spirit ~= nil then
+            local bagImage = spirit.removeAttachment(0)
+            if bagImage ~= nil then
+                bagImage = bagImage.setState(2)
+                spirit.addAttachment(bagImage)
+            end
+
             local foundSpirit = false
             for _, obj in pairs(spirit.getObjects()) do
                 if obj.guid == "606f23" then
@@ -3619,9 +3624,14 @@ function PostSetup()
     end
 
     if SetupChecker.getVar("exploratoryShadows") then
-        -- TODO change bag image to exploratory (eventually)
         local spirit = getObjectFromGUID("45e367")
         if spirit ~= nil then
+            local bagImage = spirit.removeAttachment(0)
+            if bagImage ~= nil then
+                bagImage = bagImage.setState(2)
+                spirit.addAttachment(bagImage)
+            end
+
             local foundSpirit = false
             for _, obj in pairs(spirit.getObjects()) do
                 if obj.guid == "bd2a4a" then

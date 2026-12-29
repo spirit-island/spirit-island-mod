@@ -128,7 +128,66 @@
       },
       "LuaScript": "",
       "LuaScriptState": "",
-      "XmlUI": ""
+      "XmlUI": "",
+      "States": {
+        "2": {
+          "GUID": "069c17",
+          "Name": "Custom_Tile",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 0.2,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 0.0,
+            "rotZ": 180.0,
+            "scaleX": 5.46,
+            "scaleY": 1.0,
+            "scaleZ": 5.46
+          },
+          "Nickname": "",
+          "Description": "",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.2003,
+            "g": 0.1603,
+            "b": 0.1518
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/1749057496680614961/7F089E63A8759A8A410BB99A8012A135FC40E683/",
+            "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/2050879298322028273/93BF9014778F791BDEB451635AF402490A74AD20/",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomTile": {
+              "Type": 0,
+              "Thickness": 0.2,
+              "Stackable": false,
+              "Stretch": true
+            }
+          },
+          "LuaScript": "",
+          "LuaScriptState": "",
+          "XmlUI": ""
+        }
+      }
     }
   ]
 }

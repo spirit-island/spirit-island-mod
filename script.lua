@@ -4903,9 +4903,6 @@ function GetSpawnPositions()
                     else
                         name = hit.hit_object.getName()
                     end
-                    if name == "Defend" then
-                        name = name.."-"..hit.hit_object.getStateId()
-                    end
                     local quantity = hit.hit_object.getQuantity()
                     if quantity == -1 then
                         quantity = 1
@@ -7777,12 +7774,6 @@ function recolorDefend(bag, color)
     data.ContainedObjects[1].ColorDiffuse.r = colorTint[1]
     data.ContainedObjects[1].ColorDiffuse.g = colorTint[2]
     data.ContainedObjects[1].ColorDiffuse.b = colorTint[3]
-    for _,state in pairs(data.ContainedObjects[1].States) do
-        state.Nickname = color.."'s Defend"
-        state.ColorDiffuse.r = colorTint[1]
-        state.ColorDiffuse.g = colorTint[2]
-        state.ColorDiffuse.b = colorTint[3]
-    end
     bag.destruct()
     return spawnObjectData({data = data})
 end
@@ -7897,39 +7888,22 @@ function recolorPlayerPieces(fromColor, toColor)
         for _,ab in pairs({{colors.from, colors.to}, {colors.to, colors.from}}) do
             local a, b = unpack(ab)
             for suffix, objs in pairs(b.objects) do
-                if suffix == "Presence" then
-                    local newname = a.color .. "'s " .. suffix
-                    for _, obj in ipairs(objs) do
+                local newname = a.color .. "'s " .. suffix
+                for _, obj in ipairs(objs) do
+                    obj.setName(newname)
+                    if suffix == "Presence" then
                         obj.setColorTint(a.presenceTint)
-                        obj.setName(newname)
                         if obj.getDecals() then
                             makeSacredSite({obj = obj})
                         end
                         -- Need to add a reload in order to force the non-bottom presences in stack to properly recolor
                         obj.reload()
-                    end
-                elseif suffix == "Defend" then
-                    -- Easier to grab new defend marker than to change the name and color of every state
-                    for _, obj in ipairs(objs) do
-                        local attrs = {position = obj.getPosition(), rotation = obj.getRotation(), smooth = false}
-                        local locked = obj.getLock()
-                        local state = obj.getStateId()
-                        destroyObject(obj)
-                        obj = selectedColors[a.color].defend.takeObject(attrs)
-                        if state ~= 1 then
-                            obj = obj.setState(state)
-                        end
-                        obj.setLock(locked)
-                    end
-                else
-                    local newname = a.color .. "'s " .. suffix
-                    for _, obj in ipairs(objs) do
+                    else
+                        obj.setColorTint(a.tokenTint)
                         local states = obj.getStates()
                         if states ~= nil and #states > 1 then
                             broadcastToAll("Internal Error: Object " .. obj.getName() .. " has multiple states and may not handle color swap properly.", Color.Red)
                         end
-                        obj.setColorTint(a.tokenTint)
-                        obj.setName(newname)
                     end
                 end
             end

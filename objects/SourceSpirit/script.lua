@@ -295,12 +295,6 @@ function setupSpirit(obj, player_color)
     defendData.ContainedObjects[1].ColorDiffuse.r = color.r
     defendData.ContainedObjects[1].ColorDiffuse.g = color.g
     defendData.ContainedObjects[1].ColorDiffuse.b = color.b
-    for _,stateData in pairs(defendData.ContainedObjects[1].States) do
-        stateData.Nickname = player_color.."'s "..stateData.Nickname
-        stateData.ColorDiffuse.r = color.r
-        stateData.ColorDiffuse.g = color.g
-        stateData.ColorDiffuse.b = color.b
-    end
     local defend = spawnObjectData({
         data = defendData,
         position = spos + Vector(-10.31, -0.1, 20.21),

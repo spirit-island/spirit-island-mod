@@ -1,7 +1,7 @@
 {
   "SaveName": "Spirit Island [By MJ & iakona]",
-  "EpochTime": 1798561347,
-  "Date": "12/29/2026 10:22:27 AM",
+  "EpochTime": 1798644880,
+  "Date": "12/30/2026 9:34:40 AM",
   "VersionNumber": "v20.0.8",
   "GameMode": "Spirit Island [By MJ & iakona]",
   "GameType": "Game",
@@ -648,6 +648,11 @@
       "Type": 0,
       "Name": "ReminderMask",
       "URL": "https://steamusercontent-a.akamaihd.net/ugc/2144334608481559493/F8DA1252B35DC62BE5B9A13CF53FAD7CD5320C21/"
+    },
+    {
+      "Type": 1,
+      "Name": "Spirit Island Fonts",
+      "URL": "https://steamusercontent-a.akamaihd.net/ugc/18096835194689823849/A09F147C25A243F5D9199832490458941F7613EC/"
     }
   ],
   "SnapPoints": [

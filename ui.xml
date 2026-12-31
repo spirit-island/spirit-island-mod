@@ -230,8 +230,8 @@
 </Panel>
 <Panel id="panelGameOver" visibility="Invisible" width="1280" height="720" rectAlignment="MiddleCenter" color="#C6DA8B">
     <Button fontSize="40" rectAlignment="UpperRight" width="64" height="64" onClick="hideGameOver">X</Button>
-    <Button fontSize="40" rectAlignment="UpperLeft" width="200" height="64" onClick="sacrificeGameOver">Sacrifice?</Button>
-    <Button fontSize="40" rectAlignment="UpperRight" width="150" height="64" offsetXY="-64 0" onClick="resetGameOver">Undo?</Button>
+    <Button fontSize="40" rectAlignment="UpperLeft" width="200" height="64" onClick="sacrificeGameOver" tooltip="A Sacrifice is when you both win and lose the game simultaneously" tooltipPosition="Above">Sacrifice?</Button>
+    <Button fontSize="40" rectAlignment="UpperRight" width="150" height="64" offsetXY="-64 0" onClick="resetGameOver" tooltip="Did the game accidently end or you want to undo a decision that led to your defeat?" tooltipPosition="Above">Undo?</Button>
     <TableLayout>
         <Row>
             <Cell columnSpan="4">

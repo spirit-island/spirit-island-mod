@@ -263,7 +263,6 @@ function onObjectCollisionEnter(hit_object, collision_info)
         end
         castDownTimer = Wait.time(function() castDownCallback(hit_object) end, 0.5)
     end
-    -- HACK: Temporary fix until TTS bug resolved https://tabletopsimulator.nolt.io/770
     if scenarioCard ~= nil and scenarioCard.getVar("onObjectCollision") then
         scenarioCard.call("onObjectCollisionEnter", {hit_object=hit_object, collision_info=collision_info})
     end
@@ -300,7 +299,6 @@ function onObjectCollisionExit(hit_object, collision_info)
             end
         end
     end
-    -- HACK: Temporary fix until TTS bug resolved https://tabletopsimulator.nolt.io/770
     if scenarioCard ~= nil and scenarioCard.getVar("onObjectCollision") then
         scenarioCard.call("onObjectCollisionExit", {hit_object=hit_object, collision_info=collision_info})
     end
@@ -7153,8 +7151,7 @@ function setupSwapButtons(obj, params)
             width = "270",
             height = "110",
             visibility = playerButtonVisibility,
-            -- Note: tooltips don't work on Custom UI (https://tabletopsimulator.nolt.io/1369)
-            -- tooltip="Moves your current player color to be located here. The color currently seated here will be moved to your current location. Spirit panels and other cards will be relocated if applicable.",
+            tooltip="Moves your current player color to be located here. The color currently seated here will be moved to your current location. Spirit panels and other cards will be relocated if applicable.",
         },
         children = {},
     })
@@ -7172,8 +7169,7 @@ function setupSwapButtons(obj, params)
             width = "270",
             height = "110",
             visibility = playerButtonVisibility,
-            -- Note: tooltips don't work on Custom UI (https://tabletopsimulator.nolt.io/1369)
-            -- tooltip="Change to be this color, updating all of your presence and reminder tokens accordingly. The player that is this color will be changed to be yours. Your seating position will not change.",
+            tooltip="Change to be this color, updating all of your presence and reminder tokens accordingly. The player that is this color will be changed to be yours. Your seating position will not change.",
         },
         children = {},
     })
@@ -7189,8 +7185,7 @@ function setupSwapButtons(obj, params)
             width = "270",
             height = "110",
             visibility = playSpiritVisibility,
-            -- Note: tooltips don't work on Custom UI (https://tabletopsimulator.nolt.io/1369)
-            -- tooltip="Switch to play the spirit that is here, changing your player color accordingly. Only available for spirits without a seated player. Intended for multi-handed solo games.",
+            tooltip="Switch to play the spirit that is here, changing your player color accordingly. Only available for spirits without a seated player. Intended for multi-handed solo games.",
         },
         children = {},
     })
